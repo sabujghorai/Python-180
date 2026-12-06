@@ -1,7 +1,6 @@
 
 from collections import deque
 
-
 def bfs(graph, start=None):
     visited = set()
     result = []
