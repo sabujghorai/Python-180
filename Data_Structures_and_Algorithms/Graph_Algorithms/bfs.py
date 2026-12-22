@@ -1,11 +1,8 @@
-
 from collections import deque
-
 
 def bfs(graph, start=None):
     visited = set()
     result = []
-
     def traverse(node):
         queue = deque([node])
         visited.add(node)
