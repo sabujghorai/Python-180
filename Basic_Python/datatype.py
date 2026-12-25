@@ -8,3 +8,4 @@ print(type(age)) # integer datatype
 print(type(num)) # float datatype
 print(type(abc)) # boolean datatype
 print(type(a))
+
